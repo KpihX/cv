@@ -3,28 +3,21 @@
 \PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
 \documentclass[11pt,a4paper]{moderncv}
 
-% Color MUST be declared before style (moderncv v2.4.1): banking does
-% \colorlet{sectioncolor}{color1} at package load time — color1 must
-% already exist, otherwise it silently falls back to black.
+% Color MUST be declared before style (moderncv v2.4.1)
 \moderncvcolor{blue}
 \moderncvstyle{banking}
 
-% Override first-name tint: banking default is lastnamecolor!60 (lighter).
-% Force both first and last name to the same full blue.
 \colorlet{firstnamecolor}{color1}
 
-% pdflatex font encoding — gives proper bold/italic with tgpagella
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[utf8]{inputenc}
 
-% adjust the page margins
-\usepackage[left=0.5in,right=0.5in,top=0.4in,bottom=0.3in]{geometry}
+\usepackage[left=0.45in,right=0.45in,top=0.35in,bottom=0.25in]{geometry}
 
 \usepackage{enumitem}
 \usepackage{url}
 
-% personal data
 \name{Ivann H.}{KAMDEM POUOKAM}
 \address{9 Boulevard des Maréchaux, 91120 Palaiseau}{France}{}
 \phone[mobile]{+33 6 05 95 77 85}
@@ -34,126 +27,77 @@
 \begin{document}
 
 \makecvtitle
-\vspace{-30pt}
-% \small{
-% Applied Mathematics \& AI student at École Polytechnique.  
-% Passionate about \textbf{AI applied to Infrastructure} (AIOps), Cloud Architecture, and Machine Learning pipelines.  
-% Seeking an R\&D internship starting June 2026.
-% }
+\vspace{-32pt}
 
 {\centering\small{
-Applied Mathematics \& AI student at École Polytechnique, focused on bringing AI into real products, from research prototypes to deployed systems.
-Seeking a research internship from March 22, 2027 (16 weeks minimum).
+Élève-ingénieur à l'École Polytechnique (X24), passionné par la transmission des savoirs et la pédagogie scientifique.
+Fort de 7 mois d'encadrement éducatif et d'aide aux devoirs aux Apprentis d'Auteuil, je dispense des cours particuliers
+structurés et bienveillants en Mathématiques, Physique et Informatique (Lycée, CPGE et Enseignement Supérieur).
 }\par}
+\vspace{-4pt}
 
+\section{Formation}
 
-%----------------------------------------------------------------------------------------
-%   EDUCATION
-%----------------------------------------------------------------------------------------
-
-\section{Education}
-
-\cventry{2024 -- Present}{}{École Polytechnique}{Palaiseau, France}{}{
+\cventry{2024-Présent}{}{École Polytechnique}{Palaiseau, France}{}{
 \begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.0em]
-\item Applied Mathematics \& Computer Science track
-\item Working toward a Master’s-level engineering degree (expected 2028)
+\item Cursus ingénieur polytechnicien (X24) : approfondissement en Mathématiques Appliquées et Informatique
+\item Diplôme d'ingénieur de l'École Polytechnique (grade Master, promotion 2024-2028)
 \end{itemize}
 }
 
-\cventry{2021 -- 2024}{}{National Advanced School of Engineering of Yaoundé}{Cameroon}{}{
+\cventry{2021-2024}{}{École Nationale Supérieure Polytechnique de Yaoundé (ENSPY)}{Cameroun}{}{
 \begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.0em]
-\item Leading engineering school in Cameroon
-\item 2 years common core in Mathematics, Physics, IT (ranked 2\textsuperscript{nd}/400)
-\item 1 year specialization in Computer Engineering (ranked 1\textsuperscript{st}/94)
+\item 2 ans de classes préparatoires intégrées : Mathématiques, Physique, Sciences de l'ingénieur (classé 2\textsuperscript{e}/400)
+\item 1 an de spécialisation Génie Informatique (major de promotion, classé 1\textsuperscript{er}/94)
 \end{itemize}
 }
 
-%----------------------------------------------------------------------------------------
-%   PROFESSIONAL EXPERIENCE
-%----------------------------------------------------------------------------------------
+\section{Expérience Pédagogique et Professionnelle}
 
-\section{Professional Experience}
-
-\cventry{Jun 2026 -- Aug 2026}{}{Image Research Internship – Assisted Image Culling}{DxO, Boulogne-Billancourt}{}{
-\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.1em]
-  \item Built an eye-state geometric detector \& a CNN classifier (open, closed, mi-blink, mi-squint, unknown, not-an-eye), reaching macro-F\textsubscript{1} 0.93 on the test set
-\item Architected a blur-detection pipeline on a provenance-balanced corpus (4,728 images, 8 sources), getting macro-F\textsubscript{1} 0.86 on the test set, plus 2 interpretable blur \& bokeh maps anyone can inspect
+\cventry{Sep 2024 - Avr 2025}{}{Stage de Formation Humaine et Soutien Pédagogique}{Apprentis d'Auteuil, Marcoussis}{}{
+\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.05em]
+\item Immersion de 7 mois dédiée à l'accompagnement éducatif et à l'encadrement scolaire de jeunes en difficulté (Lycée Saint-Antoine)
+\item Animation quotidienne d'ateliers de soutien scolaire individualisé, aide aux devoirs et remédiation méthodique en sciences
+\item Élaboration d'approches pédagogiques adaptées pour restaurer la confiance, la rigueur de raisonnement et l'autonomie des élèves
+\item Coordination continue avec l'équipe éducative et professorale pour lever les blocages d'apprentissage et instaurer une dynamique positive
 \end{itemize}
 }
 
-\cventry{Sep 2025 -- May 2026}{}{Scientific Research Project (PSC) – AI \& Supply Chain}{Lokad, France}{}{
-\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.1em]
-\item Developed an intelligent assistant for Supply Chain Scientists
-\item Architected a modular RAG pipeline (Parsing → Chunking → Embeddings → Retrieval) to help experts query a complex codebase
-% \item Built a semantic search layer enabling LLMs (Mistral, Gemini) to query complex DSL codebases
+\cventry{Mars 2026}{}{Hackathon International IPAI Foundation, "Rethink Education"}{Heilbronn, Allemagne}{}{
+\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.05em]
+\item Lauréat du \textbf{3\textsuperscript{e} prix} (sur 10 équipes d'élite) pour la plateforme éducative intelligente "Sapient.AI"
+\item Conception d'outils interactifs simplifiant la communication pédagogique et le suivi du travail personnel des élèves
 \end{itemize}
 }
 
-\cventry{Mar 2026}{}{IPAI Foundation Hackathon – "Rethink Education"}{Heilbronn, Germany}{}{
-\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.1em]
-\item Selected as one of the top teams from HI! PARIS to compete in an international 50h AI-in-Education hackathon
-\item Built "Sapient.AI", a proactive AI platform unifying school communication channels into a single structured interface and automating timetable management.
-\item Awarded \textbf{3\textsuperscript{rd} prize out of 10 teams}
+\cventry{Juin 2026 - Août 2026}{}{Stage de Recherche et Développement Scientifique}{DxO, Boulogne-Billancourt}{}{
+\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.05em]
+\item Développement d'algorithmes géométriques et de vision par ordinateur pour l'analyse d'images haute résolution (score F\textsubscript{1} de 0,93)
+\item Rigueur de modélisation mathématique et mise en production de pipelines de traitement de données
 \end{itemize}
 }
 
-\cventry{Nov 2025}{}{HI! PARIS – AI \& Data Science Hackathon}{Palaiseau, France}{}{
-\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.1em]
-\item Tackled two real-world challenges in 48h: large-scale regression on 1M dataset \& gamified ed-tech platform
-\item Awarded the \textbf{Best Scientific Approach Award} for rigorous methodology
+\cventry{Sep 2025 - Mai 2026}{}{Projet Scientifique Collectif (PSC), IA et Modélisation}{Lokad, France}{}{
+\begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.05em]
+\item Conception d'un système intelligent d'exploration de bases de code et d'assistance scientifique pour ingénieurs
 \end{itemize}
 }
 
-% \cventry{Sep 2024 -- Apr 2025}{}{Human Development Internship}{Saint-Antoine de Marcoussis, France}{}{
-% \begin{itemize}[leftmargin=0.15in, topsep=0pt, itemsep=0.1em]
-% \item Developed adaptability and communication skills within an educational team
-% \item Led team-building initiatives to foster group cohesion
-% \end{itemize}
-% }
-
-%----------------------------------------------------------------------------------------
-%   PROJECTS HIGHLIGHTS
-%----------------------------------------------------------------------------------------
-
-% \section{Projects Highlights}
-
-% \begin{itemize}[leftmargin=.2in]
-% \setlength\itemsep{0.35em}
-
-% \item \textbf{Homelab \& Cloud Infrastructure "kpihx-labs" (Personal R\&D)}  
-% Designed a \textbf{self-hosted private cloud} (Proxmox, LXC) with full \textbf{GitLab CI/CD} automation.  
-% Architected a secure mesh network using \textbf{Tailscale} \& \textbf{Cloudflare Tunnels} (Zero Trust) to expose services via \textbf{Traefik}.  
-% % Developing an \textbf{AI Copilot} (AIOps) to proactively analyze logs and suggest remediation, moving from reactive monitoring to autonomous supervision.
-
-% \item \textbf{Gaussian Mixture Models \& MNIST}  
-% Implemented MAP classification, EM algorithm for GMMs, and a CNN-based feature extractor reaching 99\% accuracy on MNIST.
-
-% \end{itemize}
-
-%----------------------------------------------------------------------------------------
-%   SKILLS
-%----------------------------------------------------------------------------------------
-
-\section{Technical Skills}
+\section{Compétences Pédagogiques et Scientifiques}
 
 \begin{itemize}[leftmargin=.2in]
-\setlength\itemsep{.1em}
-
-\item \textbf{AI \& machine learning:} learning predictions from data, image analysis with deep learning, assistants powered by language models
-\item \textbf{Software, cloud \& infrastructure:} Docker, automated testing and deployment pipelines, virtualized servers, secure remote access
-\item \textbf{Programming:} Python (NumPy, Pandas, PyTorch), Java, C, Bash scripting
+\setlength\itemsep{.05em}
+\item \textbf{Enseignement et méthodologie :} Pédagogie différenciée, écoute active, préparation aux devoirs et concours, rédaction rigoureuse
+\item \textbf{Mathématiques et Physique :} Analyse, algèbre linéaire, probabilités, mécanique, électromagnétisme (programmes Collège, Lycée, CPGE)
+\item \textbf{Informatique et Programmation :} Algorithmique, Python (bases et avancé), Java, C, manipulation de données
 \end{itemize}
 
-%----------------------------------------------------------------------------------------
-%   EXTRACURRICULARS & AWARDS
-%----------------------------------------------------------------------------------------
-
-\section{Extracurriculars \& Awards}
+\section{Distinctions et Engagements}
 
 \begin{itemize}[leftmargin=.2in]
-\item \textbf{Network \& Infrastructure Student Club:} Exploring agentic systems, network architectures and virtualization.
-\item \textbf{Awards:} 3\textsuperscript{rd} prize – IPAI Hackathon 2026, Best Scientific Approach (HI! PARIS 2025), ZTF Laureate (2023, 2021), Nat.\ Math Olympiad Winner (2021), Bronze – OFM (2021)
-\item \textbf{Interests:} Recreational cycling, Piano (self-taught), Badminton
+\setlength\itemsep{.05em}
+\item \textbf{Prix d'excellence :} Major National du Concours de Mathématiques AIMS (2021), Médaille de Bronze aux Olympiades Francophones de Mathématiques (2021), Lauréat des ZTF Awards d'excellence scolaire (2021, 2023)
+\item \textbf{Centres d'intérêt :} Pratique du piano en autodidacte, cyclisme, badminton
 \end{itemize}
 
 \end{document}
