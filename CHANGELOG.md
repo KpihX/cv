@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+---
+
+## [2026-10-21]
+
+### Added
+- [x] Technical Skills: added PyTorch, JAX, and OpenCV to the Python programming stack
+
 ### Fixed
 - [x] Objective: exact school dates (research internship from March 22, 2027, 16 weeks minimum) instead of vague "6-month ... end of March 2027"; wording condensed to hold 1 page
 - [x] GitHub Actions Node 24: checkout v5, upload-artifact v6, gh-release v3 (removes Node 20 deprecation annotation)
