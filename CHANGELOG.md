@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Fixed
+- [x] ENSTA/4A_2027: first-year ECTS corrected from 25 to 31, matching the signed Pegase 1A transcript (31/31 ECTS, GPA 3.98)
+
 ---
 
 ## [2026-10-21]
