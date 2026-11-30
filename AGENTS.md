@@ -30,8 +30,9 @@ Builds are **reproducible** (`FORCE_SOURCE_DATE=1` + `SOURCE_DATE_EPOCH` = last 
   - Source LaTeX: `CV_KAMDEM_Ivann.tex`
   - Root PDF output: `CV_KAMDEM_Ivann.pdf`
 - **Targeted / Specialized branches (non-master):**
-  - **Branch Naming Standard:** the `Pro/` relative folder path, lowercased for words but keeping acronym casing (`3A`, `IA`), so the derived PDF name is exactly the `Pro/` path with `/` turned into `-`:
+  - **Branch Naming Standard:** the `Pro/` relative folder path, so the derived PDF name is exactly the `Pro/` path with `/` turned into `-`:
     `<company_or_institution>/<folder_name>`
+  - **Acronyms / sigles are uppercase (e.g. ENSTA/4A_2027, MVA/4A_2027); standard names are lowercase (e.g. telecom/4A_2027).** Casing rule is strict: uppercase ONLY real acronyms/sigles (`ENSTA`, `MVA`, `IA`, `3A`), never regular school or company names (`telecom`, `columbia`, `freelance`, `acadomia`).
     Examples:
     - `columbia/stage_columbia_spatially_aware_foundation_models-x_3A_2027`
     - `columbia/stage_columbia_machine_learning_single_cell-x_3A_2027`
