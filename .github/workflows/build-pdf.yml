@@ -37,16 +37,14 @@ jobs:
 
       - name: Generate PNG preview
         run: |
-          sudo apt-get install -y imagemagick ghostscript
-          # ImageMagick 7 moved policy.xml to /etc/ImageMagick-7 and defaults to
-          # denying PDF; allow PDF for both IM6 and IM7 policy layouts.
-          for policy in /etc/ImageMagick-6/policy.xml /etc/ImageMagick-7/policy.xml; do
-            if [ -f "$policy" ]; then
-              sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' "$policy"
-              sudo sed -i 's#</policymap>#  <policy domain="coder" rights="read|write" pattern="PDF" />\n</policymap>#' "$policy"
-            fi
-          done
-          convert -density 150 CV_KAMDEM_Ivann.pdf -quality 90 -background white -alpha remove preview.png
+          # Render with poppler (pdftoppm) instead of ImageMagick's Ghostscript
+          # delegate: IM7 policy.xml and Ghostscript 10.06 deny PDF access in /tmp
+          # on ubuntu-latest, while pdftoppm has no such restriction.
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq imagemagick poppler-utils
+          pdftoppm -png -r 150 -singlefile CV_KAMDEM_Ivann.pdf cv-preview
+          convert cv-preview.png -quality 90 -background white -alpha remove preview.png
+          rm -f cv-preview.png
 
       - name: Commit preview to repo
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
