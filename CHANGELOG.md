@@ -4,6 +4,19 @@
 
 ---
 
+## [2027-01-01]
+
+### Added
+- [x] Contact header: centered address, phone, email and clickable LinkedIn, website, GitHub and Kaggle links
+- [x] Technical Skills: added TypeScript and Rust to the programming stack
+- [x] "Ideas & System Architect" tagline in the centered pitch
+
+### Changed
+- [x] Page geometry top `0.4in` -> `0.32in`, bottom `0.3in` -> `0.22in` to hold the new header on 1 page
+- [x] Rebuilt `CV_KAMDEM_Ivann.pdf` (reproducible double-pass pdflatex) and refreshed `preview.png`
+
+---
+
 ## [2026-10-21]
 
 ### Added
