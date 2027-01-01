@@ -38,8 +38,14 @@ jobs:
       - name: Generate PNG preview
         run: |
           sudo apt-get install -y imagemagick ghostscript
-          sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' \
-            /etc/ImageMagick-6/policy.xml || true
+          # ImageMagick 7 moved policy.xml to /etc/ImageMagick-7 and defaults to
+          # denying PDF; allow PDF for both IM6 and IM7 policy layouts.
+          for policy in /etc/ImageMagick-6/policy.xml /etc/ImageMagick-7/policy.xml; do
+            if [ -f "$policy" ]; then
+              sudo sed -i 's/rights="none" pattern="PDF"/rights="read|write" pattern="PDF"/' "$policy"
+              sudo sed -i 's#</policymap>#  <policy domain="coder" rights="read|write" pattern="PDF" />\n</policymap>#' "$policy"
+            fi
+          done
           convert -density 150 CV_KAMDEM_Ivann.pdf -quality 90 -background white -alpha remove preview.png
 
       - name: Commit preview to repo
